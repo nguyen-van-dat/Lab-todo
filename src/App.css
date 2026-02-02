@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  background: #eef3f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-card {
+  width: 420px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+h1 {
+  text-align: center;
+  color: #ff4d4f;
+  letter-spacing: 3px;
+}
+
+.top {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.top input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.top button {
+  background: #1890ff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.filters .active {
+  border-color: #52c41a;
+  color: #52c41a;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+li span {
+  cursor: pointer;
+}
+
+li.done span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.delete {
+  background: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+}
+
+.update {
+  background: #1890ff;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+}
+
+.no-result {
+  text-align: center;
+  color: #999;
+}
+
+/* dialog */
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dialog {
+  background: #fff;
+  padding: 20px;
+  width: 320px;
+  border-radius: 8px;
+}
+
+.dialog input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.dialog input.error {
+  border: 1px solid red;
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.primary {
+  background: #1890ff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+}
+
+.danger {
+  background: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+}
